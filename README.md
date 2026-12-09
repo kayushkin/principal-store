@@ -1,5 +1,7 @@
 # principal-store
 
+> **Archived on 2026-12-09.** This code moved into [llm-bridge-server](https://github.com/kayushkin/llm-bridge-server) on 2026-12-02 and lives at [`internal/access/principals`](https://github.com/kayushkin/llm-bridge-server/tree/main/internal/access/principals). Make changes there; this repository is read-only.
+
 `127.0.0.1:8314`. The registry of *principals* — the humans and groups a
 permission can be granted to and a card can be assigned to.
 
